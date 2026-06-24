@@ -8,4 +8,4 @@ Thumbs . db
 # Logs
 *. log
 # Future dependencies
-node_modules /
+node_modules /git 
