@@ -99,7 +99,7 @@ body {
 }
 
 .btn-primary {
-    background: #00f5c4;
+    background: #ffffff;
     color: #051424;
     text-decoration: none;
     padding: 14px 25px;
@@ -126,60 +126,8 @@ body {
     border: 1px solid rgba(255,255,255,0.1);
 }
 
-/* Sections */
 
-.section {
-    padding: 100px 8%;
-}
 
-.section-tag {
-    color: #00f5c4;
-    margin-bottom: 15px;
-    letter-spacing: 2px;
-}
-
-.section h2 {
-    font-size: 2.5rem;
-    margin-bottom: 20px;
-}
-
-.section p {
-    color: #b0bec5;
-    max-width: 800px;
-}
-
-/* Skills */
-
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 25px;
-    margin-top: 40px;
-}
-
-.card {
-    background: #0c1d30;
-    padding: 25px;
-    border-left: 3px solid #00f5c4;
-}
-
-.card h3 {
-    color: #00f5c4;
-    margin-bottom: 10px;
-}
-
-/* Contact */
-
-.contact-box {
-    margin-top: 30px;
-    background: #0c1d30;
-    padding: 25px;
-    border-left: 3px solid #00f5c4;
-}
-
-.contact-box p {
-    margin-bottom: 10px;
-}
 
 /* Responsive */
 
