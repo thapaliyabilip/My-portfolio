@@ -67,7 +67,9 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 80px 8%;
+    padding: 40px 8%;
+    border-left: #00f5c4;
+    border :10px;
 }
 
 .hero-content {
@@ -126,6 +128,121 @@ body {
     border: 1px solid rgba(255,255,255,0.1);
 }
 
+/*Skills.html*/
+.design-skills{
+    display:grid;
+    grid-template-columns:360px 1fr;
+    gap:40px;
+    padding:5px 8%;
+}
+
+.design-left{
+    display: grid;
+   
+    background:#102132;
+    border:1px solid rgba(255,255,255,.08);
+    padding:24px;
+    position:relative  ;
+    margin-bottom:20px;
+    
+
+}
+
+.tag{
+    color:#00ffd0;
+    font-size:12px;
+    letter-spacing:2px;
+}
+
+.design-left h2{
+    font-size:48px;
+    margin:18px 0;
+    color:#fff;
+}
+
+.design-left p{
+    color:#c7d2df;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.status{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:50px;
+}
+
+.status span{
+    flex:1;
+    height:2px;
+    background:#33495c;
+}
+
+.status small{
+    color:#8798a8;
+    font-size:11px;
+}
+
+.design-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.skill-card{
+    background:#102132;
+    border:1px solid rgba(255,255,255,.08);
+    padding:24px;
+    position:relative;
+}
+
+.skill-card::after{
+    content:"";
+    position:absolute;
+    top:-1px;
+    right:-1px;
+    width:16px;
+    height:16px;
+    border-top:2px solid #00ffd0;
+    border-right:2px solid #00ffd0;
+}
+
+.card-top{
+    display:flex;
+    justify-content:space-between;
+    color:#00ffd0;
+}
+
+.card-top small{
+    color:#7f8d9b;
+}
+
+.skill-card h3{
+    margin:30px 0 18px;
+    color:#fff;
+    font-size:24px;
+}
+
+.info{
+    display:flex;
+    justify-content:space-between;
+    color:#8ea0b2;
+    font-size:11px;
+    margin-bottom:8px;
+}
+
+.progress{
+    height:3px;
+    background:#304150;
+}
+
+.bar{
+    height:100%;
+    background:#00ffd0;
+}
+
+
 
 
 
@@ -151,4 +268,5 @@ body {
     .nav-links {
         gap: 15px;
     }
+    
 }
