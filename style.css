@@ -22,7 +22,7 @@ body {
   color: var(--text-primary);
   line-height: 1.6;
   overflow-x: hidden;
-  background-image: 
+  background-image:
     radial-gradient(circle at 15% 50%, rgba(59, 130, 246, 0.15), transparent 25%),
     radial-gradient(circle at 85% 30%, rgba(139, 92, 246, 0.15), transparent 25%);
   background-attachment: fixed;
@@ -80,7 +80,8 @@ nav {
   transition: width 0.3s ease;
 }
 
-.nav-links a:hover::after, .nav-links a.active::after {
+.nav-links a:hover::after,
+.nav-links a.active::after {
   width: 100%;
 }
 
@@ -188,14 +189,16 @@ section {
   box-shadow: 0 6px 20px rgba(59, 130, 246, 0.7);
 }
 
-.skills-list, .interest-list {
+.skills-list,
+.interest-list {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
 }
 
-.skills-list li, .interest-list li {
+.skills-list li,
+.interest-list li {
   background: rgba(59, 130, 246, 0.1);
   border: 1px solid rgba(59, 130, 246, 0.3);
   padding: 0.5rem 1rem;
@@ -205,7 +208,8 @@ section {
   transition: background 0.3s, transform 0.3s;
 }
 
-.skills-list li:hover, .interest-list li:hover {
+.skills-list li:hover,
+.interest-list li:hover {
   background: var(--accent-color);
   transform: translateY(-2px);
 }
@@ -241,7 +245,8 @@ section {
   font-weight: 600;
 }
 
-.input-group input, .input-group textarea {
+.input-group input,
+.input-group textarea {
   padding: 1rem;
   border-radius: 8px;
   background: rgba(255, 255, 255, 0.05);
@@ -251,7 +256,8 @@ section {
   transition: border-color 0.3s, box-shadow 0.3s;
 }
 
-.input-group input:focus, .input-group textarea:focus {
+.input-group input:focus,
+.input-group textarea:focus {
   outline: none;
   border-color: var(--accent-color);
   box-shadow: 0 0 10px var(--accent-glow);
@@ -277,6 +283,7 @@ footer {
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -285,142 +292,142 @@ footer {
 
 /*Skills.html*/
 .skills-hero {
-    min-height: 85vh;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 40px 8%;
-    border-left: #00f5c4;
-    border :10px;
+  min-height: 85vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 8%;
+  border-left: #00f5c4;
+  border: 10px;
 }
 
 .system {
-    color: #00ffd0;
-    font-size: 14px;
-    letter-spacing: 2px;
-    margin-bottom: 20px;
+  color: #00ffd0;
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
 }
 
 .skills-hero h1 {
-    font-size: 4rem;
-    margin-bottom: 20px;
-    line-height: 1.2;
+  font-size: 4rem;
+  margin-bottom: 20px;
+  line-height: 1.2;
 }
 
 .description {
-    color: #94a3b8;
-    font-size: 1.1rem;
-    line-height: 1.6;
+  color: #94a3b8;
+  font-size: 1.1rem;
+  line-height: 1.6;
 }
 
-.design-skills{
-    display:grid;
-    grid-template-columns:360px 1fr;
-    gap:40px;
-    padding:5px 8%;
+.design-skills {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 40px;
+  padding: 5px 8%;
 }
 
-.design-left{
-    display: grid;
-    background:#102132;
-    border:1px solid rgba(255,255,255,.08);
-    padding:24px;
-    position:relative  ;
-    margin-bottom:20px;
+.design-left {
+  display: grid;
+  background: #102132;
+  border: 1px solid rgba(255, 255, 255, .08);
+  padding: 24px;
+  position: relative;
+  margin-bottom: 20px;
 }
 
-.tag{
-    color:#00ffd0;
-    font-size:12px;
-    letter-spacing:2px;
+.tag {
+  color: #00ffd0;
+  font-size: 12px;
+  letter-spacing: 2px;
 }
 
-.design-left h2{
-    font-size:48px;
-    margin:18px 0;
-    color:#fff;
+.design-left h2 {
+  font-size: 48px;
+  margin: 18px 0;
+  color: #fff;
 }
 
-.design-left p{
-    color:#c7d2df;
-    line-height:1.8;
-    font-size:18px;
+.design-left p {
+  color: #c7d2df;
+  line-height: 1.8;
+  font-size: 18px;
 }
 
-.status{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    margin-top:50px;
+.status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 50px;
 }
 
-.status span{
-    flex:1;
-    height:2px;
-    background:#33495c;
+.status span {
+  flex: 1;
+  height: 2px;
+  background: #33495c;
 }
 
-.status small{
-    color:#8798a8;
-    font-size:11px;
+.status small {
+  color: #8798a8;
+  font-size: 11px;
 }
 
-.design-grid{
-    display:grid;
-    grid-template-columns:repeat(2,1fr);
-    gap:20px;
+.design-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
 }
 
-.skill-card{
-    background:#102132;
-    border:1px solid rgba(255,255,255,.08);
-    padding:24px;
-    position:relative;
+.skill-card {
+  background: #102132;
+  border: 1px solid rgba(255, 255, 255, .08);
+  padding: 24px;
+  position: relative;
 }
 
-.skill-card::after{
-    content:"";
-    position:absolute;
-    top:-1px;
-    right:-1px;
-    width:16px;
-    height:16px;
-    border-top:2px solid #00ffd0;
-    border-right:2px solid #00ffd0;
+.skill-card::after {
+  content: "";
+  position: absolute;
+  top: -1px;
+  right: -1px;
+  width: 16px;
+  height: 16px;
+  border-top: 2px solid #00ffd0;
+  border-right: 2px solid #00ffd0;
 }
 
-.card-top{
-    display:flex;
-    justify-content:space-between;
-    color:#00ffd0;
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  color: #00ffd0;
 }
 
-.card-top small{
-    color:#7f8d9b;
+.card-top small {
+  color: #7f8d9b;
 }
 
-.skill-card h3{
-    margin:30px 0 18px;
-    color:#fff;
-    font-size:24px;
+.skill-card h3 {
+  margin: 30px 0 18px;
+  color: #fff;
+  font-size: 24px;
 }
 
-.info{
-    display:flex;
-    justify-content:space-between;
-    color:#8ea0b2;
-    font-size:11px;
-    margin-bottom:8px;
+.info {
+  display: flex;
+  justify-content: space-between;
+  color: #8ea0b2;
+  font-size: 11px;
+  margin-bottom: 8px;
 }
 
-.progress{
-    height:3px;
-    background:#304150;
+.progress {
+  height: 3px;
+  background: #304150;
 }
 
-.bar{
-    height:100%;
-    background:#00ffd0;
+.bar {
+  height: 100%;
+  background: #00ffd0;
 }
 
 /* Responsive */
@@ -429,11 +436,11 @@ footer {
     flex-direction: column;
     gap: 1rem;
   }
-  
+
   h1 {
     font-size: 2.5rem;
   }
-  
+
   h2 {
     font-size: 2rem;
   }
